@@ -6,5 +6,3 @@ The diagram below shows the main system of reg-mapper. More information on each 
 [File to Dict Converter](https://github.com/aappl/reg-mapper/wiki/Dictionary-Converter)
 
 [Python Dict](https://github.com/aappl/reg-mapper/wiki/Python-Dictionary)
-
-
