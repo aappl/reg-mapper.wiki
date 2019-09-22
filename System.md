@@ -15,17 +15,16 @@ change, it won't matter to the code that uses the interface.
 
 The diagram below shows the main system of reg-mapper.
 
-<!-- Add blank line -->
-&nbsp;
+
+&nbsp; <!-- Add blank line -->
 
 ![System Diagram](images/System_Diagram.png)
 
-<!-- Add blank line -->
-&nbsp;
+&nbsp; <!-- Add blank line -->
 
 As you can see there are three types of input into the reg-mapper python code.
 #### Command Line Arguments
-Arguments passed to the command line tool when called give the user the ability to configure options on the fly.
+Arguments passed to the command line tool give the user the ability to configure options on the fly.
 Arguments set here will override their equivalents in the Tool Configuration file.
 #### Register Map Description
 This file contains the register map or maps that should be converted into the output languages.
